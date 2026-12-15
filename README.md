@@ -1,3 +1,3 @@
-Merhaba 👋 Ben Esmanur Kidir
+MERHABA 👋 BEN ESMANUR KİDİR
 
-Sosyal Hizmet Öğrencisi | İnsan ve Toplum Çalışmaları
+SOSYAL HİZMET ÖĞRENCİSİ | İNSAN VE TOPLUM ÇALIŞMALARI
